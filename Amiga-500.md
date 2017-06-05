@@ -87,6 +87,7 @@
 * Nebulus
 * New Zealand Story
 * North and South
+* Northsea Inferno
 * Nuclear War
 * Oil Imperium
 * Operation Stealth
@@ -103,6 +104,7 @@
 * Port of Call
 * POW
 * Power Drift
+* Powerdrome
 * Powermonger
 * Prince of Persia
 * Race Drivin
