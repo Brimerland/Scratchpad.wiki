@@ -17,7 +17,7 @@
 * Blasteroids
 * Blood Money
 * Bombuzal
-* Bubble+ 
+* Bubble Ghost
 * Budokan
 * Captain Blood
 * Carrier Command
