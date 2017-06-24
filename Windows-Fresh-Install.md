@@ -6,9 +6,10 @@ After installing Windows...
 - Disable indexing on all volumes
 - Disable hibernation by using 'powercfg -h off' in administrative shell
 - Unpin unused stuff from task bar
-- Uninstall unused software
-- Remove all pinned software in start menu
 - Disable Autostart of OneDrive
+- remove bloatware for all future users using powershell:
+    DISM /Online /Get-ProvisionedAppxPackages | Select-String -Pattern 'PackageName : (.*)' | foreach{ $_.Matches } | foreach { $_.Groups[1].Value } | foreach { DISM /Online /Remove-ProvisionedAppxPackage /PackageName:$_ }
+    
 
 And then ... install more:
 - Firefox
