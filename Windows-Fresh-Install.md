@@ -5,7 +5,17 @@ After installing Windows...
 - Make the explorer show known file extensions
 - Disable indexing on all volumes
 - Disable hibernation by using 'powercfg -h off' in administrative shell
-- Disable Autostart of OneDrive
+- Disable OneDrive
+
+  On Win Pro
+  Use gpedit
+  Computer Configuration -> Administrative Templates -> Windows Components
+  -> OneDrive -> Prevent the usage on OneDrive for file storage
+
+  If the OneDrive icon in explorer still remains use regedit and set 
+    HKEY_CLASSES_ROOT\CLSID\{018D5C66-4533-4307-9B53-224DE2ED1FE6}\System.IsPinnedToNameSpaceTree
+  to 0.
+
 - remove bloatware for all future users using powershell:
 
     DISM /Online /Get-ProvisionedAppxPackages | Select-String -Pattern 'PackageName : (.*)' | foreach{ $_.Matches } | foreach { $_.Groups[1].Value } | foreach { DISM /Online /Remove-ProvisionedAppxPackage /PackageName:$_ }
