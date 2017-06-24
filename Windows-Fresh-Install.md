@@ -8,6 +8,7 @@ After installing Windows...
 - Unpin unused stuff from task bar
 - Disable Autostart of OneDrive
 - remove bloatware for all future users using powershell:
+
     DISM /Online /Get-ProvisionedAppxPackages | Select-String -Pattern 'PackageName : (.*)' | foreach{ $_.Matches } | foreach { $_.Groups[1].Value } | foreach { DISM /Online /Remove-ProvisionedAppxPackage /PackageName:$_ }
     
 
