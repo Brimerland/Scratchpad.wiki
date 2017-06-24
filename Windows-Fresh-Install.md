@@ -10,6 +10,9 @@ After installing Windows...
 - remove bloatware for all future users using powershell:
 
     DISM /Online /Get-ProvisionedAppxPackages | Select-String -Pattern 'PackageName : (.*)' | foreach{ $_.Matches } | foreach { $_.Groups[1].Value } | foreach { DISM /Online /Remove-ProvisionedAppxPackage /PackageName:$_ }
+
+- remove bloatware already installed for the current user using powershell (errors will appear for some packages which can not be uninstalled):
+    Get-AppxPackage | foreach { Remove-AppxPackage $_ }
     
 
 And then ... install more:
