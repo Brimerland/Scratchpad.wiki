@@ -8,6 +8,7 @@ After installing Windows...
 - Unpin unused stuff from task bar
 - Uninstall unused software
 - Remove all pinned software in start menu
+- Disable Autostart of OneDrive
 
 And then ... install more:
 - Firefox
