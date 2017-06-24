@@ -6,6 +6,7 @@ After installing Windows...
 - Disable indexing on all volumes
 - Disable hibernation by using 'powercfg -h off' in administrative shell
 - Disable OneDrive
+  Try to uninstall. If that doesn't work do the following.
 
   On Win Pro
   Use gpedit
