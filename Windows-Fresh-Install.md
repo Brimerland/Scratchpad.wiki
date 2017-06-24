@@ -24,6 +24,7 @@ After installing Windows...
 - remove bloatware already installed for the current user using powershell (errors will appear for some packages which can not be uninstalled):
 
     Get-AppxPackage | foreach { Remove-AppxPackage $_ }
+    You might do this again after some time since Windows might be still installing stuff.
 
 - Unpin unused stuff from task bar
 - Unpin usused stuff from start menu    
